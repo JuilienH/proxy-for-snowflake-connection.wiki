@@ -14,7 +14,7 @@ This should work well except no proxy implemented in the Internet connection. Wh
 
 Here are the steps you would see in Settings:
 ![1](https://github.com/JuilienH/proxy-for-snowflake-connection/assets/22305109/6dba1021-47cb-45cd-bce6-6abfff2db567)
-![2](https://github.com/JuilienH/proxy-for-snowflake-connection/assets/22305109/c66a4a04-5063-42e0-afeb-58e4cf8270bc)
+![2](https://github.com/JuilienH/proxy-for-snowflake-connection/assets/22305109/fd6b8790-c0d4-49cd-a683-55e2c4fe01bc)
 ![3](https://github.com/JuilienH/proxy-for-snowflake-connection/assets/22305109/9e5f9cf7-3baa-4cc2-b959-1f14055616d6)
 
 You would still need to proxy server address and port from the administrator for the last step and save it after you turn it on.
