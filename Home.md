@@ -12,4 +12,10 @@ When you have fill information in the snowflake python connector as below:
 
 This should work well except no proxy implemented in the Internet connection. When a proxy connection is not found, the error message would be like: IP address ###.##.##.## is not allowed to access Snowflake. Contact your account administrator. Then there is a simple way to turn on the proxy server in Windows OS without changing the code above.
 
-Here are the steps:
+Here are the steps you would see in Settings:
+![1](https://github.com/JuilienH/proxy-for-snowflake-connection/assets/22305109/6dba1021-47cb-45cd-bce6-6abfff2db567)
+![2](https://github.com/JuilienH/proxy-for-snowflake-connection/assets/22305109/786a2744-e747-471d-9a5f-8bd73860f14d)
+![3](https://github.com/JuilienH/proxy-for-snowflake-connection/assets/22305109/9c5a95a3-8ded-4b46-9ae9-7b4768acdb3b)
+
+You would still need to proxy server address and port from the administrator for the last step and save it after you turn it on.
+
